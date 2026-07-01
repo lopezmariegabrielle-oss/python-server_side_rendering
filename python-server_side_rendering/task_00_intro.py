@@ -15,9 +15,6 @@ def generate_invitations(template, attendees):
         print("No data provided, no output files generated.")
         return
     for index, attendee in enumerate(attendees, start=1):
-        filename = f"output_{index}.txt"
-        print(filename)
-    for index, attendee in enumerate(attendees, start=1):
         name = attendee.get("name")
         title = attendee.get("event_title")
         date = attendee.get("event_date")
